@@ -2,6 +2,12 @@
 
 Changes between versions of the mod.
 
+## 0.2.3
+
+- Target Chained Beasts 1.2.0 / Steam build 27542405.
+- Resolve movement, aiming and facing hooks from the new native binary.
+- Support camera handoff with TC 1.1.5. Builds and simulated checks pass; in-game retest pending.
+
 ## 0.2.2
 
 - Update the game fingerprint and input hooks for Chained Beasts 1.0.3 / Steam build 26775394.

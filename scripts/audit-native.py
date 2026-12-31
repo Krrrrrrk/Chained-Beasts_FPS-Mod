@@ -14,7 +14,7 @@ GAME = Path(os.environ.get("CHAINED_BEASTS_GAME_DIR", r"C:\Program Files (x86)\S
 ILSPY = os.environ.get("ILSPY_PATH") or shutil.which("ilspycmd")
 if not ILSPY:
     raise SystemExit("Install ilspycmd or set ILSPY_PATH to its executable before running this audit.")
-EXPECTED_HASH = "ae48a9c3f8018d3f996c4e692a3736f8b5dcb4ead5c8d0e6e40f3e83f0004a6a"
+EXPECTED_HASH = "aaf09f7000da65742bf7f26cccbb64d77dfdfcf829e373ce1f238598d111b1b3"
 TARGETS = {"Player": ["GetModifiedPlayerInput", "GetMouseGroundPos"],
            "NetworkAgent": ["UpdateModelFacing"]}
 

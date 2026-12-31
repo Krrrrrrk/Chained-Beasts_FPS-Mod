@@ -6,7 +6,7 @@ It's a standalone BepInEx 6 IL2CPP plugin targeting `net6.0`. It borrows the gam
 
 ## What you'll need
 
-- A Windows x64 copy of Chained Beasts 1.0.3, Steam build 26775394.
+- A Windows x64 copy of Chained Beasts 1.2.0, Steam build 27542405.
 - The BepInEx 6 IL2CPP x64 setup linked in the [README](../README.md#installation), with generated assemblies in `BepInEx/interop/`.
 - A .NET SDK that can build `net6.0`. The simulated checks also need a .NET 6 runtime.
 - Python 3 if you want to run the native-entry audit or package the mod.
